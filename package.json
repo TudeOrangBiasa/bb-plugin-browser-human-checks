@@ -1,0 +1,27 @@
+{
+  "name": "bb-plugin-browser-human-checks",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Let agents try CAPTCHAs and other human checks in browser sessions, with an admin toggle.",
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Browser Human Checks",
+    "description": "Let agents try CAPTCHAs and other human checks in browser sessions, with a setting for the permission.",
+    "branding": {
+      "icon": "Lock"
+    },
+    "server": "./server.ts"
+  },
+  "scripts": {
+    "build": "bb plugin build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
