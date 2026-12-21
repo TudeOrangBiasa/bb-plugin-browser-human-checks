@@ -12,6 +12,8 @@ bb plugin install git:https://github.com/TudeOrangBiasa/bb-plugin-browser-human-
 Then open **Settings → Browser Human Checks** and turn on
 **CAPTCHAs and other human checks**.
 
+![Browser Human Checks settings page in BB](assets/screenshots/settings.jpg)
+
 The plugin adds a **Browser Human Checks** page under BB Settings with one
 setting:
 
